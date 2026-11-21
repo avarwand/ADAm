@@ -1,95 +1,82 @@
-# ADUm (Active Directory User Monitor)
-A professional **graphical Active Directory user monitoring tool** for Windows, designed to easily search and manage users across multiple domains with high performance and reliability.
-The application provides full **GUI control**, **multi-domain support**, **exact logon retrieval**, and **export capabilities**, all wrapped in a beautiful, compact dark mode interface.
+<div align="center">
+
+Avarwand
+
+# ADAm | Active Directory Account monitor
+
+</div>
+
+A **modern GUI tool** for **searching, comparing and monitoring Users and Groups across all your Active Directory domains**, with speed, clarity and safety.
+
+> _No command line | Read-only | Full overview_
 
 ---
-## Main Features
-- 🔍 **Multi-Domain Search**: Discover and filter users across multiple Active Directory domains.
-- ⏱️ **Exact Last Logon**: Retrieve precise last logon times from all domain controllers.
-- 👤 **User Account Info**: View enabled status, password last set, account expiration, creation date, and location details (office, city, postal code, street).
-- 📊 **Export to CSV**: Save search results in semicolon-delimited CSV format.
-- 📝 **Comprehensive Logging**: Track all operations with save and clear options.
-- 🎨 **Dark Mode Interface**: Modern, intuitive GUI with progress tracking and status updates.
-- ⚙️ **Smart Domain Handling**: Automatically detects reachable domains and disables unreachable ones.
-- 🔒 **Permission Aware**: Requires appropriate AD permissions for querying domains.
+
+## Features
+
+### Users
+- **Multi-domain user search**: find accounts by name, username or user principal name in one or many domains at once
+- **Account overview**: account state (enabled / disabled), creation date, password last set, account expiration, office, city, postal code and street address
+- **Multi-criteria result filter**: combine as many filter lines as you need, with a column selector, "Reverse" option and date filters (single day, before, after)
+- **Exact Last Logon**: query every domain controller for the real last logon of one user, or of all listed users, in the background, without freezing the window
+- **Color-coded log**: success, warnings and errors at a glance, with save and clear
+
+### Groups
+- **Group Members**: find groups and list all their members (users, groups and computers), with selectable attributes
+- **User Lookup**: look up a user or computer account and see its group memberships
+- **Group Compare**: compare the members of two groups (only in A, only in B, in both)
+- **User Compare**: compare the group memberships of two users or computers
+
+### Everything
+- **One shared Domains panel** for both modules: all domains of your forest load gradually, with reachability check; unreachable domains are shown in red and cannot be selected
+- **Right-click copy**: copy the value of any column of any row (for example "Copy Display Name", "Copy E-Mail Address", "Copy Last Logon Date")
+- **CSV export** of every list, with your choice of semicolon or comma as delimiter
+- **Responsive layout** that fits screens from 14" to 24"
+- **Built-in help** for missing Active Directory tools: ADAm explains what is missing and can start the installation of RSAT for you, online or from a downloaded file or folder
+- **Update check**: manual, or automatic at startup (off by default), nothing is downloaded or installed without you
+- **Read-only by design**: ADAm only reads information, it never creates, changes or deletes anything in your directory
+- **Clean dark-mode interface**, no technical knowledge required
 
 ---
+
+## How to Use
+
+1. Download the latest version from the [Releases](https://github.com/avarwand/ADAm/releases) page and run the installer
+2. Start **ADAm**. The domains of your forest load automatically in the **Domains** panel on the left
+3. **Tick at least one domain**
+4. Choose the **Users** or the **Groups** tab, and enter a search term (enter a point or a star sign to list everything)
+5. Filter, compare, right-click to copy values, or **export** the result to CSV
+6. **Done!**
+
+---
+
 ## System Requirements
-- **Operating System**: Windows 10 or later (recommended)
-- **Dependencies**: Active Directory environment with query permissions
-- **Other**: .NET Framework 4.5 or later
-All required components are handled automatically by the application.
+
+**Windows 10 / Windows 11** (or **Windows Server 2016** or newer), with the **RSAT: Active Directory Domain Services and Lightweight Directory Services Tools** (free from Microsoft), and **read access** to your Active Directory. The computer must be domain-joined or connected to your network (for example by VPN).
+
+If the Active Directory tools are missing, ADAm tells you and offers to install them, over the Internet, or from a file or folder you downloaded.
 
 ---
-## Usage
-1. **Run the Application**
-   - Execute `ADUm.exe`.
-   - The main GUI window will open automatically.
-2. **Load Domains**
-   - Click "Load Domains" to discover available Active Directory domains.
-3. **Select Domains**
-   - Choose desired domains (unreachable ones are marked and disabled).
-   - Use "Select All" for reachable domains or "Select None".
-4. **Enter Search Term**
-   - Input user search term (supports wildcards; use "." for all users).
-5. **Start Search**
-   - Click "Search Selected" to begin.
-   - Monitor progress via the status bar and log.
-6. **View Results**
-   - Results appear in the grid view.
-   - Double-click username to copy to clipboard.
-   - Click "Get Exact" for precise last logon.
-7. **Export and Manage**
-   - Use "Export CSV" to save results.
-   - Save or clear logs as needed.
-8. **Stop Search**
-   - Click "Stop" to halt ongoing searches.
 
----
-## Logging and Configuration
-- All actions and messages are displayed in the **Log Window**.
-- Log entries can be **saved or cleared** directly from the GUI.
-- Search progress and errors are logged in real-time.
-
----
-## Common Issues
-- ❌ **Domain Loading Errors**: Check AD connectivity and permissions.
-- ⚠️ **Unreachable Domains**: Marked with ✗; ensure network access to domain controllers.
-- 🔑 **Permission Denied**: Verify user has read permissions in target domains.
-- ⏱️ **Slow Searches**: Large domains may take time; use specific search terms.
-
----
-## Technical Details
-- **Framework**: Windows Forms (GUI)
-- **Engine**: Active Directory integration
-- **Automation Tools**: Built-in job management for concurrent operations
-- **License Type**: Freeware (Avarwand License)
-
----
-## Contributing
-This software is distributed as **freeware** by **Avarwand**.
-Suggestions, bug reports, and feature requests are welcome via email or GitHub issues.
-
----
 ## License
-This software is released as freeware under the following terms:
-**END USER LICENSE AGREEMENT (EULA)**
-This software, **ADUm**, is provided by **Avarwand**, free of charge for personal and commercial use.
-By installing or using this software, you agree to:
-- Use the software in compliance with the EULA
-- Not reverse engineer, decompile, or modify the software
-- Not redistribute or claim ownership of the software
-- Accept the software "as is" without warranties
-*For full EULA terms, see the LICENSE file in this repository.*
+
+**ADAm is freeware**: free to use for personal and commercial purposes, and free to share as long as it stays **complete, unmodified, free of charge**, and credited to **Avarwand**. Selling it, modifying it, or claiming it as your own is not allowed. ADAm is provided **"as is"**, without warranty.
+
+ADAm uses the **Remote Server Administration Tools (RSAT)** of Microsoft, a separate component licensed under Microsoft's own terms.
+
+The legally binding terms are in the [LICENSE](LICENSE.md) file.
 
 ---
 
-**Developed by Payam Avarwand**
-**Initial Release: September 2025**
-**Last Updated: November 12, 2025**
-
----
 ## Contact
-**Payam Avarwand**
-Email: payam_avar@yahoo.com
-© 2025 Avarwand. All rights reserved.
+
+**Developed by Avarwand Software**
+
+**Initial Release:** Sepptember 2025 <br> 
+**Latest Update:** November 2026 (v2.1.19.1)
+
+
+📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
+🌐 [github.com/avarwand](https://github.com/avarwand/)
+
+© 2025–2026 Avarwand. All rights reserved.
