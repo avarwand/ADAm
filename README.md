@@ -66,15 +66,14 @@ ADAm uses the **Remote Server Administration Tools (RSAT)** of Microsoft, a sepa
 
 The legally binding terms are in the [LICENSE](LICENSE.md) file.
 
----
-
-## Contact
-
-**Developed by Avarwand Software**
 
 **Initial Release:** Sepptember 2025 <br> 
 **Latest Update:** November 2026 (v2.1.19.1)
 
+---
+
+
+## Contact
 
 📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
 🌐 [github.com/avarwand](https://github.com/avarwand/)
