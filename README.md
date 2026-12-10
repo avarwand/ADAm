@@ -60,22 +60,35 @@ If the Active Directory tools are missing, ADAm tells you and offers to install 
 
 ## License
 
-**ADAm is freeware**: free to use for personal and commercial purposes, and free to share as long as it stays **complete, unmodified, free of charge**, and credited to **Avarwand**. Selling it, modifying it, or claiming it as your own is not allowed. ADAm is provided **"as is"**, without warranty.
+ADAm is **freeware**, released under a custom End User License Agreement (EULA) by **Avarwand**.
 
-ADAm uses the **Remote Server Administration Tools (RSAT)** of Microsoft, a separate component licensed under Microsoft's own terms.
+You may use and share ADAm free of charge, subject to the terms of the included [LICENSE.md](LICENSE.md).
 
-The legally binding terms are in the [LICENSE](LICENSE.md) file.
-
-
-**Initial Release:** Sepptember 2025 <br> 
-**Latest Update:** November 2026 (v2.1.19.1)
+ADAm is provided **"as is"**, without warranty of any kind.
 
 ---
 
+## Code Statistics
 
-## Contact
+Initial Release: September 2025  <br>
+Latest Update: December 2026 (v2.1.38.1)
+
+![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity.svg)
+
+---
+
+## Contributing
+
+ADAm is primarily maintained by Avarwand.
+Suggestions, bug reports, and improvement ideas are welcome. Pull requests are currently not accepted.
+
+---
+
+## About
+
+**Developed by Avarwand Software**
 
 📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)  
 🌐 [github.com/avarwand](https://github.com/avarwand/)
 
-© 2025–2026 Avarwand. All rights reserved.
+© 2026 Avarwand. All rights reserved.
