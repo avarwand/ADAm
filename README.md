@@ -2,9 +2,12 @@
 
 Avarwand
 
-# ADAm | Active Directory Account monitor
+# Active Directory Account monitor
+
+[![WinGet Package](https://img.shields.io/winget/v/Avarwand.ADAM?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.ADAM)
 
 </div>
+
 
 A **modern GUI tool** for **searching, comparing and monitoring Users and Groups across all your Active Directory domains**, with speed, clarity and safety.
 
