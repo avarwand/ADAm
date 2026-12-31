@@ -44,7 +44,13 @@ A **modern GUI tool** for **searching, comparing and monitoring Users and Groups
 
 ## How to Use
 
-1. Download the latest version from the [Releases](https://github.com/avarwand/ADAm/releases) page and run the installer
+1. The easiest way to install ADAm is through WinGet:
+
+```powershell
+winget install Avarwand.ADAm
+```
+Alternatively, download a release from the [Releases](https://github.com/avarwand/ADAm/releases) page.
+
 2. Start **ADAm**. The domains of your forest load automatically in the **Domains** panel on the left
 3. **Tick at least one domain**
 4. Choose the **Users** or the **Groups** tab, and enter a search term (enter a point or a star sign to list everything)
