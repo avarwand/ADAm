@@ -4,7 +4,7 @@ Avarwand
 
 # Active Directory Account monitor
 
-[![WinGet Package](https://img.shields.io/winget/v/Avarwand.ADAM?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.ADAM)
+[![WinGet Package](https://img.shields.io/winget/v/Avarwand.ADAm?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.ADAm)
 
 </div>
 
